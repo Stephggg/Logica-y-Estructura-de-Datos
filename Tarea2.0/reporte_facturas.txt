@@ -1,0 +1,22 @@
+
+--- Factura #F0001 ---
+Cliente: Steph
+Fecha: 2025-04-06 18:11:41
+Productos:
+  - lapiz: 2 x C$5.00 = C$10.00
+  - hojas: 5 x C$7.00 = C$35.00
+Subtotal sin IVA: C$45.00
+IVA (15%): C$6.75
+Total a pagar (con IVA): C$51.75
+----------------------------------------
+
+--- Factura #F0002 ---
+Cliente: Emma
+Fecha: 2025-04-06 18:12:28
+Productos:
+  - cartuchera: 1 x C$10.00 = C$10.00
+  - borrador: 1 x C$2.00 = C$2.00
+Subtotal sin IVA: C$12.00
+IVA (15%): C$1.80
+Total a pagar (con IVA): C$13.80
+----------------------------------------

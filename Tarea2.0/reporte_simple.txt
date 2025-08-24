@@ -1,0 +1,5 @@
+=== REPORTE SIMPLE DE VENTAS ===
+Total de facturas emitidas: 2
+Total acumulado en ventas: C$65.55
+Fecha de la última factura: 2025-04-06 18:12:28
+===================================

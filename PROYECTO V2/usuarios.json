@@ -1,0 +1,24 @@
+{
+    "usuarios": {
+        "Steph": {
+            "username": "Steph",
+            "password_hash": "$2b$12$ozbdBdG1O1zmEX27d9k5veJ2.rLPt4QQHMUijoyu4sSSCBU8bhaHi",
+            "datos_personales": {
+                "nombre": "stephany",
+                "fecha_nacimiento": "02-08-2005"
+            },
+            "intereses": {
+                "musica": "cas",
+                "videojuegos": "tlou"
+            },
+            "privacidad": {
+                "nombre": true,
+                "edad": true
+            },
+            "solicitudes_enviadas": [],
+            "solicitudes_recibidas": [],
+            "foto_path": null
+        }
+    },
+    "amistades": []
+}

@@ -1,0 +1,23 @@
+class Nodo:
+    def __init__(self, dato):
+        self.dato = dato
+        self.enlace = None
+class ListaEnlazada:
+    def __init__(self):
+        self.cabeza = None
+    def insertar(self, nuevo_dato):
+        nuevo_nodo = Nodo(nuevo_dato)
+        nuevo_nodo.enlace = self.cabeza
+        self.cabeza = nuevo_nodo
+    def mostrar(self):
+        actual = self.cabeza
+        while actual is not None:
+            print(actual.dato, end=" -> ")
+            actual = actual.enlace
+        print("None")
+# Uso de la lista enlazada
+lista = ListaEnlazada()
+lista.insertar(10)
+lista.insertar(20)
+lista.insertar(30)
+lista.mostrar()  # Salida esperada: 30 -> 20 -> 10 -> None

@@ -1,0 +1,100 @@
+1;Silla;15.99;50
+2;Mesa;22.99;75
+3;Lámpara;9.49;100
+4;Sofá;5.99;120
+5;Escritorio;34.99;60
+6;Cama;19.49;80
+7;Almohada;12.99;45
+8;Cojín;8.99;150
+9;Estante;30.99;30
+10;Silla de oficina;25.49;65
+11;Sillón;44.99;40
+12;Mesa de noche;10.99;90
+13;Lámpara de pie;50.99;35
+14;Cuna;27.49;100
+15;Cortina;18.99;60
+16;Lámpara de escritorio;24.99;85
+17;Silla de comedor;13.49;50
+18;Sofá cama;9.99;200
+19;Espejo;17.49;60
+20;Vitrina;11.99;100
+21;Silla plegable;29.99;75
+22;Silla de jardín;33.49;80
+23;Colchón;39.99;60
+24;Mesa de comedor;21.99;50
+25;Aparador;47.99;45
+26;Silla reclinable;8.49;110
+27;Mesa de centro;40.99;30
+28;Mueble de TV;28.99;70
+29;Lámpara de mesa;53.99;25
+30;Cesta de ropa;15.99;80
+31;Mueble organizador;35.49;55
+32;Taburete;6.99;150
+33;Espejo de pie;11.49;120
+34;Silla gaming;14.99;90
+35;Mesa auxiliar;38.99;40
+36;Cajonera;22.49;80
+37;Lámpara de mesa;19.99;65
+38;Cama individual;25.99;95
+39;Cama doble;18.49;70
+40;Silla con brazos;20.99;60
+41;Cajón organizador;17.99;100
+42;Alfombra;35.49;45
+43;Mesa de trabajo;11.49;130
+44;Silla de escritorio;29.49;75
+45;Cesta de almacenamiento;8.99;100
+46;Lámpara de techo;17.29;50
+47;Mesa de café;23.99;45
+48;Espejo de pared;19.49;60
+49;Sillón de descanso;27.99;30
+51;Silla de bar;18.49;100
+52;Sofá de esquina;43.99;25
+53;Mesa auxiliar de madera;21.99;80
+54;Silla de terraza;15.79;60
+55;Mesa plegable;24.99;55
+56;Silla de plástico;8.49;150
+57;Cajón con ruedas;12.99;90
+58;Cama matrimonial;40.99;40
+59;Sofá modular;60.99;25
+60;Mueble de almacenaje;16.99;80
+61;Silla ergonómica;22.99;70
+62;Mesa para computadora;25.99;60
+63;Cama de niño;19.49;95
+64;Banco de jardín;27.49;50
+65;Alfombra de baño;10.49;150
+66;Sofá chaise longue;45.99;30
+67;Mesa de comedor extensible;31.99;50
+68;Silla de comedor madera;26.99;75
+69;Cama nido;21.99;80
+70;Sillón de jardín;17.99;100
+71;Mueble de cocina;34.99;35
+72;Silla plegable de aluminio;11.99;120
+73;Sofá modular 3 piezas;49.99;30
+74;Mesa de trabajo plegable;14.99;90
+75;Silla de metal;18.49;60
+76;Escritorio con almacenamiento;28.99;70
+77;Silla con respaldo alto;13.99;85
+78;Banco de madera;23.49;50
+79;Estantería de pared;21.49;95
+80;Colchón viscoelástico;75.99;25
+81;Mesa baja;22.99;60
+82;Cajón de oficina;19.79;100
+83;Silla acolchonada;12.99;120
+84;Mesa con sillas;39.99;40
+85;Sillón reclinable de cuero;99.99;20
+86;Espejo decorativo;17.49;80
+87;Cama de madera;45.99;30
+88;Mesa para TV;18.29;100
+89;Cojín decorativo;8.99;150
+90;Lámpara de escritorio LED;19.99;70
+91;Silla con ruedas;25.49;60
+92;Sofá 2 plazas;33.99;45
+93;Mesita de noche;9.49;120
+94;Cajón de madera;14.99;100
+95;Silla para niños;10.99;150
+96;Mueble con espejo;23.99;50
+97;Silla para oficina ejecutiva;38.49;30
+98;Cama con cajones;29.99;60
+99;Lámpara colgante;8.49;80
+100;Escritorio compacto;18.99;0
+101;Teclado;15.99;43
